@@ -405,6 +405,7 @@
       max-width: 34rem; margin-top: 1rem; line-height: 1.6;
       text-shadow: 0 2px 12px rgba(0,0,0,.35);
     }
+    .visit-campus-btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;font-weight:800;letter-spacing:.02em;padding:.95rem 1.6rem;border-radius:999px;border:2px solid #fff3c4;box-shadow:0 12px 30px rgba(0,0,0,.35),0 10px 25px rgba(196,154,42,.35)}.visit-campus-btn svg:last-child{transition:transform .2s ease}.visit-campus-btn:hover svg:last-child{transform:translateX(4px)}
     .hero-cta-row { display: flex; flex-wrap: wrap; gap: .85rem; margin-top: 1.75rem; }
 
     /* Stat strip */
@@ -535,6 +536,37 @@
 @media(max-width:640px){.sbdm-modal{padding:10px}.sbdm-head{padding:26px 22px}.sbdm-title{font-size:30px}.sbdm-body{padding:22px}.sbdm-grid{grid-template-columns:1fr}}
 </style>
 <style id="department-staff-photo-style">.department-staff-photo{width:3rem;height:3rem;flex:0 0 3rem;border-radius:.75rem;object-fit:cover;border:1px solid #e4e4e7;background:#f4f4f5}</style>
+<style id="ysc-page-styles">
+.ysc-wrap{grid-column:1/-1;display:flex;flex-direction:column;gap:1.75rem}
+.ysc-h{font-size:.72rem;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:#5C1522;margin-bottom:.8rem;display:flex;align-items:center;gap:.6rem}
+.ysc-h::after{content:"";flex:1;height:1px;background:#e4e4e7}
+.ysc-team{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.ysc-person{display:flex;align-items:center;gap:1rem;padding:1rem;border:1px solid #e4e4e7;border-radius:1.1rem;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.04);transition:box-shadow .2s,transform .2s,border-color .2s}
+.ysc-person:hover{box-shadow:0 10px 24px rgba(92,21,34,.12);transform:translateY(-2px);border-color:#C49A2A}
+.ysc-avatar{width:4.5rem;height:4.5rem;flex:0 0 4.5rem;border-radius:1rem;object-fit:cover;background:#f4f4f5;border:2px solid #C49A2A}
+.ysc-initials{display:flex;align-items:center;justify-content:center;width:4.5rem;height:4.5rem;flex:0 0 4.5rem;border-radius:1rem;background:linear-gradient(135deg,#5C1522,#7a1d2e);color:#f3d98b;font-weight:900;font-size:1.4rem;border:2px solid #C49A2A}
+.ysc-name{font-weight:900;font-size:1.05rem;color:#18181b;line-height:1.2}
+.ysc-role{font-size:.68rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#C49A2A;margin:.2rem 0 .45rem}
+.ysc-mail{display:inline-flex;align-items:center;gap:.35rem;font-size:.78rem;font-weight:700;color:#5C1522;word-break:break-all}
+.ysc-mail:hover{color:#C49A2A;text-decoration:underline}
+.ysc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.ysc-card{border:1px solid #e4e4e7;border-radius:1.1rem;padding:1.15rem 1.2rem;background:#fafafa}
+.ysc-card-top{display:flex;align-items:center;gap:.7rem;margin-bottom:.65rem}
+.ysc-ico{width:2.4rem;height:2.4rem;border-radius:.7rem;background:#5C1522;color:#f3d98b;display:flex;align-items:center;justify-content:center;flex:0 0 2.4rem}
+.ysc-ico svg{width:1.2rem;height:1.2rem}
+.ysc-card h3{font-weight:900;color:#18181b;font-size:1rem}
+.ysc-card ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.ysc-card li{position:relative;padding-left:1.1rem;font-size:.85rem;line-height:1.5;color:#52525b}
+.ysc-card li::before{content:"";position:absolute;left:0;top:.55em;width:.45rem;height:.45rem;border-radius:50%;background:#C49A2A}
+.ysc-card p{font-size:.85rem;line-height:1.6;color:#52525b}
+.ysc-cta{border-radius:1.25rem;padding:1.5rem;background:linear-gradient(120deg,#5C1522,#3d0d17);color:#fff;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem}
+.ysc-cta h3{font-weight:900;font-size:1.2rem}
+.ysc-cta p{font-size:.85rem;color:rgba(255,255,255,.8);margin-top:.25rem;max-width:30rem;line-height:1.55}
+.ysc-btns{display:flex;flex-wrap:wrap;gap:.6rem}
+.ysc-btn{display:inline-flex;align-items:center;gap:.4rem;background:#C49A2A;color:#2a0a10;font-weight:900;font-size:.8rem;border-radius:999px;padding:.65rem 1.1rem;transition:filter .2s}
+.ysc-btn:hover{filter:brightness(1.1)}
+@media(max-width:640px){.ysc-team,.ysc-grid{grid-template-columns:1fr}.ysc-cta{padding:1.25rem}}
+</style>
 
   <style id="ux-refresh-overrides">
     /* A consistent, calmer type system and more readable page rhythm */
@@ -1232,9 +1264,8 @@ html.a11y-scaled .club-label,html.a11y-scaled .sbdm-label,html.a11y-scaled .seas
     <!-- Overlay headline / CTAs -->
     <div class="hero-copy">
       <div class="hero-inner">
-        <span class="hero-eyebrow">Raider Nation · Stearns, KY</span>
         <div class="hero-cta-row">
-          <a href="https://www.google.com/maps/dir/?api=1&amp;destination=400+Raider+Way%2C+Stearns%2C+KY" class="btn-pill btn-pill-outline" target="_blank" rel="noopener noreferrer">Visit Our Campus</a>
+          <a href="https://www.google.com/maps/dir/?api=1&amp;destination=400+Raider+Way%2C+Stearns%2C+KY" class="btn-pill btn-pill-gold visit-campus-btn" target="_blank" rel="noopener noreferrer" aria-label="Visit Our Campus - get directions in Google Maps, opens in a new tab"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg><span>Visit Our Campus</span><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </div>
       </div>
     </div>
@@ -1827,7 +1858,46 @@ function staffImage(name, departmentKey){
   return file ? './' + encodeURI(file) : '';
 }
 
-function openDepartmentModalByKey(key){const d=departmentInfo[key];if(!d)return;document.getElementById('deptModalIcon').textContent=d.icon;document.getElementById('deptModalTitle').textContent=d.title;document.getElementById('deptModalIntro').textContent=d.intro;let groups=d.groups||[['',d.staff||[]]];document.getElementById('deptModalStaff').innerHTML=groups.map(g=>g[1].map(n=>`<div class="${key==='math'?'math-staff-card ':key==='social'?'social-studies-staff-card ':key==='science'?'science-staff-card ':key==='language'?'language-arts-staff-card ':key==='cte'?'cte-staff-card ':key==='humanities'?'humanities-staff-card ':key==='library'?'library-staff-card ':''}bg-zinc-50 border border-zinc-200 rounded-2xl p-4">${staffImage(n,key)?`<img class="department-staff-photo" src="${staffImage(n,key)}" alt="${n}" loading="lazy">`:""}<div><div class="font-extrabold text-zinc-800">${n}</div>${g[0]?`<div class="text-xs font-bold uppercase tracking-wider text-[#5C1522] mt-1">${g[0]}</div>`:''}${key==='administration'?'':key==='humanities'&&humanitiesContactInfo[n]?`<div class="text-sm font-semibold text-zinc-700 mt-1">${humanitiesContactInfo[n].role}</div><a href="mailto:${humanitiesContactInfo[n].email}" class="block text-xs text-[#5C1522] hover:text-[#C49A2A] hover:underline break-all mt-1">${humanitiesContactInfo[n].email}</a>`:`<a href="mailto:${deptEmail(n)}" class="text-xs text-[#5C1522] hover:text-[#C49A2A] hover:underline break-all">${deptEmail(n)}</a>`}</div></div>`).join('')).join('') + (key==='ysc'?`<div class="mt-6 grid gap-4 md:grid-cols-2"><section class="rounded-2xl border border-zinc-200 bg-white p-5"><h3 class="font-black text-zinc-900 mb-2">How We Can Help</h3><ul class="list-disc pl-5 space-y-1 text-sm text-zinc-700"><li>Help connecting with food, clothing, and basic-needs resources</li><li>School supplies and hygiene-resource referrals</li><li>Family support and community-service referrals</li><li>Help finding student and family support services</li></ul></section><section class="rounded-2xl border border-zinc-200 bg-white p-5"><h3 class="font-black text-zinc-900 mb-2">Programs &amp; Opportunities</h3><ul class="list-disc pl-5 space-y-1 text-sm text-zinc-700"><li>Student leadership and mentoring opportunities</li><li>Community service projects and volunteer activities</li><li>Student activities and special events</li><li>Information about available YSC programs</li></ul></section><section class="rounded-2xl border border-zinc-200 bg-white p-5"><h3 class="font-black text-zinc-900 mb-2">Community Resources</h3><p class="text-sm text-zinc-700">Connect with the YSC team for information about local food, clothing, transportation, wellness, and family-support resources.</p></section><section class="rounded-2xl border border-zinc-200 bg-white p-5"><h3 class="font-black text-zinc-900 mb-2">News &amp; Upcoming Events</h3><p class="text-sm text-zinc-700">Check back for YSC announcements, resource fairs, donation drives, community projects, and upcoming opportunities.</p></section><section class="rounded-2xl border border-[#5C1522]/20 bg-[#5C1522]/5 p-5 md:col-span-2"><h3 class="font-black text-zinc-900 mb-2">Need Assistance?</h3><p class="text-sm text-zinc-700">Students and families are encouraged to contact Scott Jones or Sarah Coffey to ask questions or discuss available support. Services and resources may vary.</p></section></div>`:'');document.getElementById('departmentModal').classList.add('show');document.body.style.overflow='hidden';closeAllDropdowns()}
+function openDepartmentModalByKey(key){const d=departmentInfo[key];if(!d)return;const _h=document.querySelector('#departmentModal .dept-modal-head');if(_h){_h.classList.remove('ysc-modal-head');_h.querySelectorAll('.ysc-tagline').forEach(e=>e.remove())}const _l=document.querySelector('#departmentModal .dept-label');if(_l)_l.style.display='';if(key==='ysc'){openYscPage(d);return}document.getElementById('deptModalIcon').textContent=d.icon;document.getElementById('deptModalTitle').textContent=d.title;document.getElementById('deptModalIntro').textContent=d.intro;let groups=d.groups||[['',d.staff||[]]];document.getElementById('deptModalStaff').innerHTML=groups.map(g=>g[1].map(n=>`<div class="${key==='math'?'math-staff-card ':key==='social'?'social-studies-staff-card ':key==='science'?'science-staff-card ':key==='language'?'language-arts-staff-card ':key==='cte'?'cte-staff-card ':key==='humanities'?'humanities-staff-card ':key==='library'?'library-staff-card ':''}bg-zinc-50 border border-zinc-200 rounded-2xl p-4">${staffImage(n,key)?`<img class="department-staff-photo" src="${staffImage(n,key)}" alt="${n}" loading="lazy">`:""}<div><div class="font-extrabold text-zinc-800">${n}</div>${g[0]?`<div class="text-xs font-bold uppercase tracking-wider text-[#5C1522] mt-1">${g[0]}</div>`:''}${key==='administration'?'':key==='humanities'&&humanitiesContactInfo[n]?`<div class="text-sm font-semibold text-zinc-700 mt-1">${humanitiesContactInfo[n].role}</div><a href="mailto:${humanitiesContactInfo[n].email}" class="block text-xs text-[#5C1522] hover:text-[#C49A2A] hover:underline break-all mt-1">${humanitiesContactInfo[n].email}</a>`:`<a href="mailto:${deptEmail(n)}" class="text-xs text-[#5C1522] hover:text-[#C49A2A] hover:underline break-all">${deptEmail(n)}</a>`}</div></div>`).join('')).join('') + (key==='ysc'?`<div class="mt-4 grid gap-4 grid-cols-1 sm:grid-cols-2 col-span-1 sm:col-span-2 w-full"><section class="rounded-2xl border border-zinc-200 bg-white p-5"><h3 class="font-black text-zinc-900 mb-2">How We Can Help</h3><ul class="list-disc pl-5 space-y-1 text-sm text-zinc-700"><li>Help connecting with food, clothing, and basic-needs resources</li><li>School supplies and hygiene-resource referrals</li><li>Family support and community-service referrals</li><li>Help finding student and family support services</li></ul></section><section class="rounded-2xl border border-zinc-200 bg-white p-5"><h3 class="font-black text-zinc-900 mb-2">Programs &amp; Opportunities</h3><ul class="list-disc pl-5 space-y-1 text-sm text-zinc-700"><li>Student leadership and mentoring opportunities</li><li>Community service projects and volunteer activities</li><li>Student activities and special events</li><li>Information about available YSC programs</li></ul></section><section class="rounded-2xl border border-zinc-200 bg-white p-5"><h3 class="font-black text-zinc-900 mb-2">Community Resources</h3><p class="text-sm text-zinc-700">Connect with the YSC team for information about local food, clothing, transportation, wellness, and family-support resources.</p></section><section class="rounded-2xl border border-zinc-200 bg-white p-5"><h3 class="font-black text-zinc-900 mb-2">News &amp; Upcoming Events</h3><p class="text-sm text-zinc-700">Check back for YSC announcements, resource fairs, donation drives, community projects, and upcoming opportunities.</p></section><section class="rounded-2xl border border-[#5C1522]/20 bg-[#5C1522]/5 p-5 md:col-span-2"><h3 class="font-black text-zinc-900 mb-2">Need Assistance?</h3><p class="text-sm text-zinc-700">Students and families are encouraged to contact Scott Jones or Sarah Coffey to ask questions or discuss available support. Services and resources may vary.</p></section></div>`:'');document.getElementById('departmentModal').classList.add('show');document.body.style.overflow='hidden';closeAllDropdowns()}
+
+function openYscPage(d){
+  const ic=n=>({
+    heart:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>',
+    star:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg>',
+    users:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg>',
+    cal:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>',
+    mail:'<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>'
+  })[n];
+  const person=n=>{
+    const img=staffImage(n,'ysc');
+    const ini=n.split(/\s+/).map(p=>p[0]).join('').slice(0,2).toUpperCase();
+    const em=deptEmail(n);
+    const pic=img?`<img class="ysc-avatar" src="${img}" alt="${n}" loading="lazy" onerror="this.outerHTML='<div class=&quot;ysc-initials&quot;>${ini}</div>'">`:`<div class="ysc-initials">${ini}</div>`;
+    return `<div class="ysc-person">${pic}<div><div class="ysc-name">${n}</div><div class="ysc-role">YSC Coordinator</div><a class="ysc-mail" href="mailto:${em}">${ic('mail')}${em}</a></div></div>`;
+  };
+  const names=d.groups[0][1];
+  const card=(icon,title,body)=>`<section class="ysc-card"><div class="ysc-card-top"><div class="ysc-ico">${ic(icon)}</div><h3>${title}</h3></div>${body}</section>`;
+  const list=a=>'<ul>'+a.map(x=>`<li>${x}</li>`).join('')+'</ul>';
+  document.getElementById('deptModalIcon').textContent='';
+  document.getElementById('deptModalTitle').textContent=d.title;
+  document.getElementById('deptModalIntro').textContent=d.intro;
+  document.getElementById('deptModalIntro').insertAdjacentHTML('afterend','');
+
+
+  const lbl=document.querySelector('#departmentModal .dept-label'); if(lbl) lbl.style.display='none';
+  document.getElementById('deptModalStaff').innerHTML=`<div class="ysc-wrap">
+    <div><div class="ysc-h">Meet Your YSC Team</div><div class="ysc-team">${names.map(person).join('')}</div></div>
+    <div><div class="ysc-h">What We Offer</div><div class="ysc-grid">
+      ${card('heart','How We Can Help',list(['Help connecting with food, clothing, and basic-needs resources','School supplies and hygiene-resource referrals','Family support and community-service referrals','Help finding student and family support services']))}
+      ${card('star','Programs &amp; Opportunities',list(['Student leadership and mentoring opportunities','Community service projects and volunteer activities','Student activities and special events','Information about available YSC programs']))}
+      ${card('users','Community Resources','<p>Connect with the YSC team for information about local food, clothing, transportation, wellness, and family-support resources.</p>')}
+      ${card('cal','News &amp; Upcoming Events','<p>Check back for YSC announcements, resource fairs, donation drives, community projects, and upcoming opportunities.</p>')}
+    </div></div>
+    <div class="ysc-cta"><div><h3>Need Assistance?</h3><p>Students and families are encouraged to contact ${names.join(' or ')} to ask questions or discuss available support. Services and resources may vary.</p></div>
+    <div class="ysc-btns">${names.map(n=>`<a class="ysc-btn" href="mailto:${deptEmail(n)}">${ic('mail')} Email ${n.split(' ')[0]}</a>`).join('')}</div></div>
+  </div>`;
+  document.getElementById('departmentModal').classList.add('show');document.body.style.overflow='hidden';closeAllDropdowns();
+}
 function openDepartmentsModal(){openDepartmentModalByKey('math')}
 function closeDepartmentModal(){document.getElementById('departmentModal').classList.remove('show');document.body.style.overflow=''}
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeDepartmentModal()});
