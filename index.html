@@ -1672,8 +1672,8 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelect
 /* To show real photos in a club pop-up, add file names here, e.g.  drama:['drama1.jpg','drama2.jpg','drama3.jpg']
    (put the image files in the same folder as index.html). Empty = "Add a photo" placeholders. */
 const clubPhotos={drama:['drama1','drama2','drama3'],band:['band1','band2','band3'],choir:['choir1','choir2','choir3'],ffa:['ffa1','ffa2','ffa3'],beta:['beta1','beta2','beta3'],hosa:['hosa1','hosa2','hosa3'],tsa:['tsa1','tsa2','tsa3'],fca:['fca1','fca2','fca3'],foreign:['foreign1','foreign2','foreign3']};
-/* Photos are named club1, club2, club3 (e.g. tsa1, tsa2, tsa3) and stored beside index.html. All files are lowercase .jpg. */
-var clubPhotoExts=['jpg'];
+/* Photos are named club1, club2, club3 (e.g. tsa1, tsa2, tsa3) and stored beside index.html. Looks for .jpg, then .JPG. */
+var clubPhotoExts=['jpg','JPG'];
 function clubPhotoFail(img){var n=parseInt(img.getAttribute('data-n')||'0',10)+1;if(n<clubPhotoExts.length){img.setAttribute('data-n',n);img.src='./'+encodeURI(img.getAttribute('data-base'))+'.'+clubPhotoExts[n];}else{var t=img.parentNode;t.className='club-photo';t.innerHTML='<div>'+img.getAttribute('data-title')+' photo</div>';}}
 
 /* sponsors: [name, role shown on the card] */
