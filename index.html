@@ -886,6 +886,7 @@ html.a11y-scaled .club-label,html.a11y-scaled .sbdm-label,html.a11y-scaled .seas
             <a href="#" onclick="openDepartmentModalByKey('library'); return false;" class="dept-menu-link block text-sm text-zinc-700 hover:bg-zinc-50 hover:text-[#5C1522] font-medium"><span class="dept-menu-label">Library</span></a>
             <a href="#" onclick="openDepartmentModalByKey('administration'); return false;" class="dept-menu-link block text-sm text-zinc-700 hover:bg-zinc-50 hover:text-[#5C1522] font-medium"><span class="dept-menu-label">Administration</span></a>
             <a href="#" onclick="openDepartmentModalByKey('ysc'); return false;" class="dept-menu-link block text-sm text-zinc-700 hover:bg-zinc-50 hover:text-[#5C1522] font-medium"><span class="dept-menu-label">YSC</span></a>
+            <a href="#" onclick="openDepartmentModalByKey('support'); return false;" class="dept-menu-link block text-sm text-zinc-700 hover:bg-zinc-50 hover:text-[#5C1522] font-medium"><span class="dept-menu-label">Support and Operations</span></a>
           </div>
         </li>
 
@@ -1087,6 +1088,7 @@ html.a11y-scaled .club-label,html.a11y-scaled .sbdm-label,html.a11y-scaled .seas
           <a href="#" onclick="openDepartmentModalByKey('library'); return false;" class="block py-3 text-sm text-zinc-600 hover:text-[#5C1522]">Library</a>
           <a href="#" onclick="openDepartmentModalByKey('administration'); return false;" class="block py-3 text-sm text-zinc-600 hover:text-[#5C1522]">Administration</a>
           <a href="#" onclick="openDepartmentModalByKey('ysc'); return false;" class="block py-3 text-sm text-zinc-600 hover:text-[#5C1522]">YSC</a>
+          <a href="#" onclick="openDepartmentModalByKey('support'); return false;" class="block py-3 text-sm text-zinc-600 hover:text-[#5C1522]">Support and Operations</a>
         </div>
       </div>
       <div class="border-b border-zinc-100">
@@ -1787,6 +1789,7 @@ const departmentInfo={
  humanities:{title:'Art & Humanities',icon:'',intro:'Encouraging creativity, expression, physical wellness, communication, and appreciation of the arts and languages.',groups:[['Art',['Haylee McKeehan']],['Health and Physical Education',['Derrick Smith','Riley Richmond']],['Broadcasting and Journalism',['Teresa King']],['Band',['Michelle Simpson']],['Music',['Megan Byrge']],['Spanish',['Sol Branscum']]]},
  library:{title:'Library',icon:'',intro:'Supporting student learning through access to books, research resources, technology, and information.',staff:['Tami Starrett']},
  administration:{title:'Administration',icon:'',intro:'Meet the leadership team at McCreary Central High School.',groups:[['Principal',['Charlotte Barnett']],['Assistant Principal (Instruction)',['Michelle Shepherd']],['Assistant Principal (Discipline)',['Roy Monhollen']],['Dual Credit Coordinator',['Mitch Sexton']],['GearUp Lead',['Brittany Stephens']],['Counselor',['Ruth Birney','Katelynn Goins']],['Lead Interventionist',['Leigha Sumner']]]},
+ support:{title:'Support and Operations',icon:'',intro:'The support and operations team keeps McCreary Central running every day.',staff:['Carolyn Bryant','Tyler Byrd','Gracie Canada','Lindsey Coffey','Nicole Elam','Russell Gilreath','Lindel Jones','Jennifer Kennedy','Creasha King','Kat King','Freda Loudermilk','Kayla Marple','Kim Montgomery','Carrie Morrow','Ashley Rains','Ashley Slaven','Jamie Smith','Lily Smith','Jimmy Stephens','Daniel Taylor','Darcey Taylor','Shane Taylor','Bill Tucker','Jacob Vanover']},
  ysc:{title:'Youth Service Center (YSC)',icon:'',intro:'You Belong. You Matter. We’re Here to Help! The Youth Service Center connects students and families with support, resources, and opportunities. Contact the YSC team to learn what assistance and programs are currently available.',groups:[['YSC Coordinators',['Scott Jones','Sarah Coffey']]]}
 };
 const humanitiesContactInfo={
@@ -1836,7 +1839,31 @@ const staffImageFiles = {
   'Michelle Simpson':'Simpson_Michelle.jpg',
   'Megan Byrge':'Byrge_Megan.jpg',
   'Sol Branscum':'Branscum_Sol.jpg',
-  'Tami Starrett':'Starrett_Tami.jpg'
+  'Tami Starrett':'Starrett_Tami.jpg',
+  'Carolyn Bryant':'Bryant_Carolyn.jpg',
+  'Tyler Byrd':'Byrd_Tyler.jpg',
+  'Gracie Canada':'Canada_Gracie.jpg',
+  'Lindsey Coffey':'Coffey_Lindsey.jpg',
+  'Nicole Elam':'Elam_Nicole.jpg',
+  'Russell Gilreath':'Gilreath_Russell.jpg',
+  'Lindel Jones':'Jones_Lindel.jpg',
+  'Jennifer Kennedy':'Kennedy_Jennifer.jpg',
+  'Creasha King':'King_Creasha.jpg',
+  'Kat King':'King_Kat.jpg',
+  'Freda Loudermilk':'Loudermilk_Freda.jpg',
+  'Kayla Marple':'Marple_Kayla.jpg',
+  'Kim Montgomery':'Montgomery_Kim.jpg',
+  'Carrie Morrow':'Morrow_Carrie.jpg',
+  'Ashley Rains':'Rains_Ashley.jpg',
+  'Ashley Slaven':'Slaven_Ashley.jpg',
+  'Jamie Smith':'Smith_Jamie.jpg',
+  'Lily Smith':'Smith_Lily.jpg',
+  'Jimmy Stephens':'Stephens_Jimmy.jpg',
+  'Daniel Taylor':'Taylor_Daniel.jpg',
+  'Darcey Taylor':'Taylor_Darcey.jpg',
+  'Shane Taylor':'Taylor_Shane.jpg',
+  'Bill Tucker':'Tucker_Bill.jpg',
+  'Jacob Vanover':'Vanover_Jacob.jpg'
 };
 
 // All staff photos are stored beside index.html in the repository root.
